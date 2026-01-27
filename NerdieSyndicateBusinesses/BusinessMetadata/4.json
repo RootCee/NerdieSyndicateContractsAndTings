@@ -1,0 +1,20 @@
+{
+    "name": "Manufacturing Unit",
+    "description": "A robust manufacturing unit that serves as an industrial backbone for Nerdie City. A powerhouse in the Nerdie Blaq Syndicate Underground.",
+    "image": "https://ipfs.io/ipfs/bafybeifdbv5n4n5wpsrs5vsqw5sfr44a3dcsulm772hlsxdrdvqim2npfm/4.png",
+    "attributes": [
+      {
+        "trait_type": "Business Type",
+        "value": "Manufacturing"
+      },
+      {
+        "trait_type": "Max Supply",
+        "value": 60
+      },
+      {
+        "trait_type": "Price",
+        "value": "0.02 ETH"
+      }
+    ]
+  }
+  

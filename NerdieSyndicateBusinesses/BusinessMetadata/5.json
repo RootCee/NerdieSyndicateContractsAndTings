@@ -1,0 +1,20 @@
+{
+    "name": "Financial Institution",
+    "description": "A premier financial institution that fuels investment and growth in Nerdie City. A top-tier asset within the Nerdie Blaq Syndicate Underground.",
+    "image": "https://ipfs.io/ipfs/bafybeifdbv5n4n5wpsrs5vsqw5sfr44a3dcsulm772hlsxdrdvqim2npfm/5.png",
+    "attributes": [
+      {
+        "trait_type": "Business Type",
+        "value": "Finance"
+      },
+      {
+        "trait_type": "Max Supply",
+        "value": 40
+      },
+      {
+        "trait_type": "Price",
+        "value": "0.025 ETH"
+      }
+    ]
+  }
+  

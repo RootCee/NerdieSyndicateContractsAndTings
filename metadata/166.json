@@ -1,0 +1,47 @@
+{
+    "name": "Nerdie Blaq NFT #166",
+    "description": "A unique character from the Nerdie Syndicate underground.",
+    "image": "https://ipfs.io/ipfs/bafybeicrrpu2jv7mageglwo7bgsq6ii3raujko3joyiehbctr5uf3riyoi/166.png",
+    "attributes": [
+        {
+            "trait_type": "Rarity",
+            "value": "Rare"
+        },
+        {
+            "trait_type": "Faction",
+            "value": "Crypto Nomads"
+        },
+        {
+            "trait_type": "Reputation",
+            "value": "Elite"
+        },
+        {
+            "trait_type": "Role in Nerdie City",
+            "value": "Data Broker"
+        },
+        {
+            "trait_type": "Location",
+            "value": "Dark Alley"
+        },
+        {
+            "trait_type": "Catchphrase",
+            "value": "Stay in the shadows."
+        },
+        {
+            "trait_type": "AI-Driven Crypto Portfolio",
+            "value": "AI Whale"
+        },
+        {
+            "trait_type": "Scene",
+            "value": "Safehouse"
+        },
+        {
+            "trait_type": "Detected Objects",
+            "value": "person, tie"
+        },
+        {
+            "trait_type": "Dominant Color",
+            "value": "#20252e"
+        }
+    ]
+}

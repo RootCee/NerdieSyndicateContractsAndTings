@@ -1,0 +1,8 @@
+{
+    "name": "Nerdie Syndicate",
+    "description": "A collection of 200 unique avatars located inside Nerdie City.",
+    "image": "https://ipfs.io/ipfs/bafkreig7bqqmdomifa5kvaj6ot4a2rjzfuvtekcxswbg5hzvae7qng4ejq",
+    "external_link": "https://nerdieblaq.xyz",
+    "seller_fee_basis_points": 500, // 5% royalty
+    "fee_recipient": "0xf5b4d9fA0B3883b5A5Ffba865bc18eab70D2F3C5"
+  }

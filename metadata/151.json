@@ -1,0 +1,47 @@
+{
+    "name": "Nerdie Blaq NFT #151",
+    "description": "A unique character from the Nerdie Syndicate underground.",
+    "image": "https://ipfs.io/ipfs/bafybeicrrpu2jv7mageglwo7bgsq6ii3raujko3joyiehbctr5uf3riyoi/151.png",
+    "attributes": [
+        {
+            "trait_type": "Rarity",
+            "value": "Uncommon"
+        },
+        {
+            "trait_type": "Faction",
+            "value": "Blockchain Syndicate"
+        },
+        {
+            "trait_type": "Reputation",
+            "value": "Elite"
+        },
+        {
+            "trait_type": "Role in Nerdie City",
+            "value": "Code Warrior"
+        },
+        {
+            "trait_type": "Location",
+            "value": "Dark Alley"
+        },
+        {
+            "trait_type": "Catchphrase",
+            "value": "No risk, no reward."
+        },
+        {
+            "trait_type": "AI-Driven Crypto Portfolio",
+            "value": "Crypto Oracle"
+        },
+        {
+            "trait_type": "Scene",
+            "value": "Nerdie City"
+        },
+        {
+            "trait_type": "Detected Objects",
+            "value": "person"
+        },
+        {
+            "trait_type": "Dominant Color",
+            "value": "#393030"
+        }
+    ]
+}

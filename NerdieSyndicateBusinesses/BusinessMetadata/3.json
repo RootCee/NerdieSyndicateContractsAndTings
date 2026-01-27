@@ -1,0 +1,20 @@
+{
+    "name": "Entertainment Venue",
+    "description": "A vibrant entertainment venue that brings fun and culture to Nerdie City. Owned by the Nerdie Blaq Syndicate Underground.",
+    "image": "https://ipfs.io/ipfs/bafybeifdbv5n4n5wpsrs5vsqw5sfr44a3dcsulm772hlsxdrdvqim2npfm/3.png",
+    "attributes": [
+      {
+        "trait_type": "Business Type",
+        "value": "Entertainment"
+      },
+      {
+        "trait_type": "Max Supply",
+        "value": 75
+      },
+      {
+        "trait_type": "Price",
+        "value": "0.012 ETH"
+      }
+    ]
+  }
+  

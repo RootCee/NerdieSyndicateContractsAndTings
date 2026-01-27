@@ -1,0 +1,47 @@
+{
+    "name": "Nerdie Blaq NFT #80",
+    "description": "A unique character from the Nerdie Syndicate underground.",
+    "image": "https://ipfs.io/ipfs/bafybeicrrpu2jv7mageglwo7bgsq6ii3raujko3joyiehbctr5uf3riyoi/80.png",
+    "attributes": [
+        {
+            "trait_type": "Rarity",
+            "value": "Rare"
+        },
+        {
+            "trait_type": "Faction",
+            "value": "Blockchain Syndicate"
+        },
+        {
+            "trait_type": "Reputation",
+            "value": "Elite"
+        },
+        {
+            "trait_type": "Role in Nerdie City",
+            "value": "Code Warrior"
+        },
+        {
+            "trait_type": "Location",
+            "value": "Cyber HQ"
+        },
+        {
+            "trait_type": "Catchphrase",
+            "value": "The house always wins."
+        },
+        {
+            "trait_type": "AI-Driven Crypto Portfolio",
+            "value": "Crypto Oracle"
+        },
+        {
+            "trait_type": "Scene",
+            "value": "AI Underworld"
+        },
+        {
+            "trait_type": "Detected Objects",
+            "value": "person, tie"
+        },
+        {
+            "trait_type": "Dominant Color",
+            "value": "#292b30"
+        }
+    ]
+}

@@ -1,0 +1,47 @@
+{
+    "name": "Nerdie Blaq NFT #15",
+    "description": "A unique character from the Nerdie Syndicate underground.",
+    "image": "https://ipfs.io/ipfs/bafybeicrrpu2jv7mageglwo7bgsq6ii3raujko3joyiehbctr5uf3riyoi/15.png",
+    "attributes": [
+        {
+            "trait_type": "Rarity",
+            "value": "Epic"
+        },
+        {
+            "trait_type": "Faction",
+            "value": "Blockchain Syndicate"
+        },
+        {
+            "trait_type": "Reputation",
+            "value": "Elite"
+        },
+        {
+            "trait_type": "Role in Nerdie City",
+            "value": "Data Broker"
+        },
+        {
+            "trait_type": "Location",
+            "value": "Cyber HQ"
+        },
+        {
+            "trait_type": "Catchphrase",
+            "value": "Hack the planet."
+        },
+        {
+            "trait_type": "AI-Driven Crypto Portfolio",
+            "value": "AI Whale"
+        },
+        {
+            "trait_type": "Scene",
+            "value": "Nerdie City"
+        },
+        {
+            "trait_type": "Detected Objects",
+            "value": "person, tie, car"
+        },
+        {
+            "trait_type": "Dominant Color",
+            "value": "#27272b"
+        }
+    ]
+}

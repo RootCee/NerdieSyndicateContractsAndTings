@@ -1,0 +1,20 @@
+{
+    "name": "Tech Startup",
+    "description": "A cutting-edge tech startup driving innovation in Nerdie City. A key asset of the Nerdie Blaq Syndicate Underground.",
+    "image": "https://ipfs.io/ipfs/bafybeifdbv5n4n5wpsrs5vsqw5sfr44a3dcsulm772hlsxdrdvqim2npfm/2.png",
+    "attributes": [
+      {
+        "trait_type": "Business Type",
+        "value": "Tech"
+      },
+      {
+        "trait_type": "Max Supply",
+        "value": 50
+      },
+      {
+        "trait_type": "Price",
+        "value": "0.015 ETH"
+      }
+    ]
+  }
+  

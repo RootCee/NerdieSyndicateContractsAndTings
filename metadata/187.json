@@ -1,0 +1,47 @@
+{
+    "name": "Nerdie Blaq NFT #187",
+    "description": "A unique character from the Nerdie Syndicate underground.",
+    "image": "https://ipfs.io/ipfs/bafybeicrrpu2jv7mageglwo7bgsq6ii3raujko3joyiehbctr5uf3riyoi/187.png",
+    "attributes": [
+        {
+            "trait_type": "Rarity",
+            "value": "Uncommon"
+        },
+        {
+            "trait_type": "Faction",
+            "value": "Byte Rebels"
+        },
+        {
+            "trait_type": "Reputation",
+            "value": "Elite"
+        },
+        {
+            "trait_type": "Role in Nerdie City",
+            "value": "Trader"
+        },
+        {
+            "trait_type": "Location",
+            "value": "Cyber HQ"
+        },
+        {
+            "trait_type": "Catchphrase",
+            "value": "Hack the planet."
+        },
+        {
+            "trait_type": "AI-Driven Crypto Portfolio",
+            "value": "AI Whale"
+        },
+        {
+            "trait_type": "Scene",
+            "value": "Cyber HQ"
+        },
+        {
+            "trait_type": "Detected Objects",
+            "value": "person"
+        },
+        {
+            "trait_type": "Dominant Color",
+            "value": "#323133"
+        }
+    ]
+}
